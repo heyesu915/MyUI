@@ -1,0 +1,294 @@
+﻿:root {
+  --ui-blue: #cfe8ff;
+  --ui-blue-strong: #9ec7ff;
+  --ui-cream: #fffacd;
+  --ui-cream-strong: #fffacd;
+  --ui-text: #2b4b66;
+  --ui-glass: rgba(255, 250, 205, 0.65);
+  --ui-glass-strong: rgba(255, 250, 205, 0.85);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eaf4ff, #fff6d6);
+  color: var(--ui-text);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.ui-box {
+  background: var(--ui-glass);
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 12px;
+  box-shadow: none;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-title {
+  font-weight: 700;
+  margin: 0 0 6px 0;
+}
+
+.ui-alert {
+  padding: 12px 14px;
+}
+
+.ui-alert-text {
+  margin: 0;
+}
+
+.ui-button {
+  padding: 10px 16px;
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 12px;
+  background: var(--ui-glass-strong);
+  color: var(--ui-text);
+  cursor: pointer;
+  box-shadow: none;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-button:hover {
+  background: var(--ui-glass-strong);
+}
+
+.ui-button:active {
+  background: var(--ui-blue);
+  border-color: var(--ui-cream);
+}
+
+.ui-button:focus {
+  outline: none;
+}
+
+.ui-menu {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ui-menu-item {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  background: var(--ui-glass-strong);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-menu-item.active {
+  border-color: var(--ui-blue-strong);
+  background: var(--ui-blue);
+}
+
+.ui-multi {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 220px;
+  overflow: hidden;
+}
+
+.ui-multi-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ui-glass-strong);
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 2px solid var(--ui-blue-strong);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-tabs {
+  padding: 10px;
+}
+
+.ui-tab-list {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.ui-tab-button {
+  padding: 8px 12px;
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 10px;
+  background: var(--ui-glass-strong);
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-tab-button.active {
+  background: var(--ui-blue);
+}
+
+.ui-tab-panel {
+  padding: 10px;
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 10px;
+  background: var(--ui-glass-strong);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1em;
+  height: 1em;
+  color: var(--ui-text);
+}
+
+.ui-input-box {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ui-input {
+  padding: 8px 10px;
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 10px;
+  background: var(--ui-glass-strong);
+  outline: none;
+  box-shadow: none;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-input:focus {
+  border-color: var(--ui-blue-strong);
+  background: var(--ui-blue);
+}
+
+.ui-select {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 220px;
+}
+
+.ui-select-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 10px;
+  background: var(--ui-glass-strong);
+  padding: 8px 10px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-select-value {
+  font-size: 14px;
+}
+
+.ui-select-arrow {
+  font-size: 12px;
+}
+
+.ui-select-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ui-select-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ui-glass-strong);
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 2px solid var(--ui-blue-strong);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ui-select-option.disabled {
+  opacity: 0.5;
+}
+
+.ui-upload {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ui-upload-input {
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 10px;
+  background: var(--ui-glass-strong);
+  padding: 8px 10px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: var(--ui-text);
+  cursor: pointer;
+}
+
+.ui-upload-input::file-selector-button {
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 8px;
+  background: var(--ui-glass-strong);
+  padding: 6px 10px;
+  margin-right: 8px;
+  color: var(--ui-text);
+  cursor: pointer;
+}
+
+.ui-upload-input::-webkit-file-upload-button {
+  border: 2px solid var(--ui-blue-strong);
+  border-radius: 8px;
+  background: var(--ui-glass-strong);
+  padding: 6px 10px;
+  margin-right: 8px;
+  color: var(--ui-text);
+  cursor: pointer;
+}
+
+.ui-upload-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.ui-form {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 240px;
+}
+
+.ui-form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ui-form-label {
+  font-size: 12px;
+}
+
+.ui-form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
